@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/icon.png" width="140" height="140" alt="封心广告插件图标">
-
 # 封心广告插件
 
 **本地 DNS 广告拦截 · 无需 Root**
@@ -50,10 +48,6 @@
 | 内置离线规则 | 4 套，共 219,148 条 |
 | 发布日期 | 2026-12-26 |
 
-**签名证书 SHA-256：** `0afe23b757c6975e64f3bb197a577cfee8543b6501a0e069261fe4f770eee5ad`
-
-> APK 使用 APK Signature Scheme v2 + v3 签名。如需自行校验，可执行：
->
 > ```bash
 > apksigner verify --print-certs 封心广告插件-v7.0.2.apk
 > sha256sum 封心广告插件-v7.0.2.apk
